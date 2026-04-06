@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحميل التطبيق</title>
+
+<!-- إضافة الخط -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Cairo', Arial;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* الهيدر */
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+/* البوكس الرئيسي */
+.hero {
+    background: linear-gradient(135deg, #FE2B78, #A51246);
+    padding: 30px;
+    border-radius: 0 0 40px 40px;
+    text-align: center;
+}
+
+/* صورة */
+.hero img {
+    width: 120px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* اسم */
+.hero h1 {
+    margin: 15px 0 5px;
+}
+
+/* وصف */
+.hero p {
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+/* زر */
+.download-btn {
+    margin-top: 20px;
+    background: #FED136;
+    color: black;
+    padding: 14px 35px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ملاحظة */
+.note {
+    margin-top: 10px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* قسم المميزات */
+.section {
+    padding: 25px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 15px;
+}
+
+/* خطوات */
+.steps {
+    padding: 20px;
+}
+
+.step {
+    margin-bottom: 15px;
+}
+
+/* الصور */
+.gallery {
+    padding: 20px;
+}
+
+.images {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.images img {
+    width: 180px;
+    border-radius: 12px;
+}
+
+/* سكرول */
+.images::-webkit-scrollbar {
+    height: 5px;
+}
+.images::-webkit-scrollbar-thumb {
+    background: #FE2B78;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- الهيرو -->
+<div class="hero">
+    <img src="app.jpg">
+    <h1>Chicken Road</h1>
+    <p>انطلق في مغامرة عبور الطريق وتحدَّ السرعة والتركيز 🐔🔥</p>
+
+    <a href="Chicken Road.apk" download>
+        <button class="download-btn">⬇ تحميل الآن</button>
+    </a>
+
+    <div class="note">
+        ⚠️ بعض الدول لا يعمل فيها التطبيق — الحل بالأسفل
+    </div>
+</div>
+
+<!-- المميزات -->
+<div class="section">
+    <h2>🔥 مميزات اللعبة</h2>
+
+    <div class="card">⚡ تجربة سريعة ومليئة بالتحدي</div>
+    <div class="card">🎮 أسلوب لعب بسيط وإدماني</div>
+    <div class="card">🏆 تحدي نفسك وتسجيل أعلى النقاط</div>
+</div>
+
+<!-- خطوات -->
+<div class="steps">
+    <h2>📥 طريقة التثبيت</h2>
+
+    <div class="step">1- اضغط على زر التحميل</div>
+    <div class="step">2- فعّل التثبيت من مصادر غير معروفة</div>
+    <div class="step">3- ثبّت اللعبة وابدأ التحدي 🔥</div>
+</div>
+
+<!-- الصور -->
+<div class="gallery">
+    <h2>📸 لقطات من داخل اللعبة</h2>
+
+    <div class="images">
+        <img src="1.jpg">
+        <img src="2.jpg">
+        <img src="3.jpg">
+        <img src="4.jpg">
+        <img src="5.jpg">
+    </div>
+</div>
+
+</body>
+</html>
